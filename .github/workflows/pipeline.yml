@@ -219,7 +219,7 @@ jobs:
               curl -fsSL https://get.docker.com | sudo sh
               sudo systemctl enable --now docker
             fi
-            sudo docker pull topicos2025/entradasya-
+            sudo docker pull topicos2025/entradasya-web:latest
             sudo docker rm -f entradasya-web || true
-            sudo docker run -d --name entradasya-web --restart unless-stopped -p 80:80 topicos2025/entradasya-
+            sudo docker run -d --name entradasya-web --restart unless-stopped -p 80:80 topicos2025/entradasya-web:latest
           EOF
