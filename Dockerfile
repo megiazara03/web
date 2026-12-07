@@ -1,4 +1,4 @@
-# Stage 1: Build Vite/React production bundle
+﻿# Stage 1: Build Vite/React production bundle
 FROM node:20-alpine AS builder
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -38,4 +38,3 @@ COPY --from=builder /app/dist /app/dist
 EXPOSE 80
 ENTRYPOINT ["/server"]
 
-MAINTAINER test-error
