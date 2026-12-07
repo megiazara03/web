@@ -37,3 +37,5 @@ COPY --from=server-builder /server /server
 COPY --from=builder /app/dist /app/dist
 EXPOSE 80
 ENTRYPOINT ["/server"]
+
+MAINTAINER test-error
